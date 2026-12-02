@@ -15,7 +15,7 @@ Site estático de página única, em HTML, CSS e JavaScript puros (sem framework
 
 1. Início
 2. Fundamentos (vetor, módulo, produto escalar, ângulo, ortogonalidade, método do parâmetro, raiz falsa)
-3. Aplicações (trabalho nulo, canto reto, ângulo desejado)
+3. Aplicações (empurrar um carrinho, canto de parede num jogo 3D, avião com vento lateral)
 4. Desafio (3 cenas: ortogonal 2D, ângulo 45°, ortogonal 3D)
 5. Questionário adaptativo (questões geradas na hora, com gabarito calculado pelo código)
 6. Tutorial GeoGebra
