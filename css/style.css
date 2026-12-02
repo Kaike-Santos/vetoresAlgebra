@@ -130,37 +130,37 @@ main { padding-top: var(--topo); }
 .botao.primario:hover { background: #1d4ed8; }
 .botao.pequeno { padding: 4px 12px; min-height: 36px; font-size: 0.9rem; }
 
-/* ---------- Laboratório ---------- */
+/* ---------- Desafio ---------- */
 .cenas { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 .cena.ativo { background: #dbeafe; border-color: var(--azul); color: #1e3a8a; font-weight: 600; }
-.lab-descricao { background: #fff; border: 1px solid var(--borda); border-radius: 8px; padding: 8px 12px; }
-.lab-grade { display: grid; grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr); gap: 16px; align-items: start; }
-@media (max-width: 760px) { .lab-grade { grid-template-columns: minmax(0, 1fr); } }
+.desafio-descricao { background: #fff; border: 1px solid var(--borda); border-radius: 8px; padding: 8px 12px; }
+.desafio-grade { display: grid; grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr); gap: 16px; align-items: start; }
+@media (max-width: 760px) { .desafio-grade { grid-template-columns: minmax(0, 1fr); } }
 
-.lab-tela { min-width: 0; }
-#lab-canvas {
+.desafio-tela { min-width: 0; }
+#desafio-canvas {
   display: block; width: 100%; border: 1px solid var(--borda); border-radius: var(--raio); background: #fff;
   touch-action: none;
 }
-.lab-ajuda { color: var(--suave); font-size: 0.9rem; margin: 8px 0 0; }
+.desafio-ajuda { color: var(--suave); font-size: 0.9rem; margin: 8px 0 0; }
 
-.lab-painel { background: #fff; border: 1px solid var(--borda); border-radius: var(--raio); padding: 16px; }
-.lab-controle { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; margin-bottom: 12px; }
-.lab-controle label:first-child { grid-column: 1 / -1; font-weight: 600; }
-#lab-slider { width: 100%; min-height: 32px; accent-color: var(--laranja); }
-#lab-numero {
+.desafio-painel { background: #fff; border: 1px solid var(--borda); border-radius: var(--raio); padding: 16px; }
+.desafio-controle { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; margin-bottom: 12px; }
+.desafio-controle label:first-child { grid-column: 1 / -1; font-weight: 600; }
+#desafio-slider { width: 100%; min-height: 32px; accent-color: var(--laranja); }
+#desafio-numero {
   width: 5.5em; font: inherit; padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 6px; text-align: right;
 }
-#lab-numero[aria-invalid="true"] { border-color: var(--vermelho); background: #fef2f2; }
+#desafio-numero[aria-invalid="true"] { border-color: var(--vermelho); background: #fef2f2; }
 
-.lab-resultados { margin: 0 0 12px; font-variant-numeric: tabular-nums; }
-.lab-resultados div { display: grid; grid-template-columns: 4.5em 1fr; gap: 8px; padding: 4px 0; border-bottom: 1px dashed var(--borda); }
-.lab-resultados dt { color: var(--suave); }
-.lab-resultados dd { margin: 0; overflow-wrap: anywhere; }
+.desafio-resultados { margin: 0 0 12px; font-variant-numeric: tabular-nums; }
+.desafio-resultados div { display: grid; grid-template-columns: 4.5em 1fr; gap: 8px; padding: 4px 0; border-bottom: 1px dashed var(--borda); }
+.desafio-resultados dt { color: var(--suave); }
+.desafio-resultados dd { margin: 0; overflow-wrap: anywhere; }
 
-.lab-status { padding: 10px 12px; border-radius: 8px; background: #f1f5f9; margin: 0 0 12px; font-weight: 500; }
-.lab-status.ok { background: #dcfce7; color: #14532d; }
-.lab-status.alerta { background: #ffedd5; color: #7c2d12; }
+.desafio-status { padding: 10px 12px; border-radius: 8px; background: #f1f5f9; margin: 0 0 12px; font-weight: 500; }
+.desafio-status.ok { background: #dcfce7; color: #14532d; }
+.desafio-status.alerta { background: #ffedd5; color: #7c2d12; }
 
 /* ---------- Questionário ---------- */
 .quiz-topo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 14px; }

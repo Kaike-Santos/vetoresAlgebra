@@ -61,7 +61,7 @@ var Vetores = (function (g) { return g.Vetores || (g.Vetores = {}); })(
 
   document.addEventListener('DOMContentLoaded', function () {
     iniciarMenu();
-    if (V.lab) V.lab.iniciar();
+    if (V.desafio) V.desafio.iniciar();
     if (V.quiz) V.quiz.iniciar();
   });
 })(Vetores);

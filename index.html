@@ -18,7 +18,7 @@
         <a href="#inicio">Início</a>
         <a href="#fundamentos">Fundamentos</a>
         <a href="#aplicacoes">Aplicações</a>
-        <a href="#laboratorio">Laboratório</a>
+        <a href="#desafio">Desafio</a>
         <a href="#questionario">Questionário</a>
         <a href="#geogebra">Tutorial GeoGebra</a>
       </nav>
@@ -33,7 +33,7 @@
       <h1>Descobrindo o parâmetro</h1>
       <p class="lead">Aprenda a achar o valor de <i>a</i> que deixa dois vetores ortogonais ou com um ângulo dado.<br>
         Monte a equação com o produto escalar, resolva e confira o resultado.</p>
-      <a class="botao primario" href="#laboratorio">Ir para o laboratório</a>
+      <a class="botao primario" href="#desafio">Ir para o desafio</a>
     </section>
 
     <!-- 2. Fundamentos -->
@@ -122,36 +122,36 @@
           <p>Duas direções <b>u</b> = (1, 3) e <b>v</b> = (2, a) devem formar 45°. A equação fica:</p>
           <p class="formula">a² + 3a − 4 = 0 ⇒ a = 1 ou a = −4</p>
           <p>Só <strong>a = 1</strong> dá 45°. Em a = −4 o ângulo é 135°: é a <a href="#f-raiz-falsa">raiz falsa</a>.
-            Veja isso acontecer na <a href="#laboratorio">cena 2 do laboratório</a>.</p>
+            Veja isso acontecer na <a href="#desafio">cena 2 do desafio</a>.</p>
         </article>
       </div>
     </section>
 
-    <!-- 4. Laboratório -->
-    <section id="laboratorio" class="secao">
-      <h2>Laboratório</h2>
+    <!-- 4. Desafio -->
+    <section id="desafio" class="secao">
+      <h2>Desafio</h2>
       <p>Escolha uma cena, mude o parâmetro <i>a</i> e veja o produto escalar e o ângulo mudarem ao vivo.</p>
-      <div class="cenas" role="group" aria-label="Cenas do laboratório">
+      <div class="cenas" role="group" aria-label="Cenas do desafio">
         <button type="button" class="botao cena" data-cena="0">1 · Ortogonal 2D</button>
         <button type="button" class="botao cena" data-cena="1">2 · Ângulo 45°</button>
         <button type="button" class="botao cena" data-cena="2">3 · Ortogonal 3D</button>
       </div>
-      <p id="lab-descricao" class="lab-descricao"></p>
-      <div class="lab-grade">
-        <div class="lab-tela">
-          <canvas id="lab-canvas" tabindex="0" role="img" aria-label="Desenho dos vetores"></canvas>
-          <p id="lab-ajuda" class="lab-ajuda"></p>
+      <p id="desafio-descricao" class="desafio-descricao"></p>
+      <div class="desafio-grade">
+        <div class="desafio-tela">
+          <canvas id="desafio-canvas" tabindex="0" role="img" aria-label="Desenho dos vetores"></canvas>
+          <p id="desafio-ajuda" class="desafio-ajuda"></p>
         </div>
-        <div class="lab-painel">
-          <div class="lab-controle">
-            <label for="lab-slider">Parâmetro <i>a</i></label>
-            <input id="lab-slider" type="range" min="-10" max="10" step="0.1" value="0">
-            <label class="visualmente-oculto" for="lab-numero">Valor de a</label>
-            <input id="lab-numero" type="text" inputmode="decimal" autocomplete="off" size="6">
+        <div class="desafio-painel">
+          <div class="desafio-controle">
+            <label for="desafio-slider">Parâmetro <i>a</i></label>
+            <input id="desafio-slider" type="range" min="-10" max="10" step="0.1" value="0">
+            <label class="visualmente-oculto" for="desafio-numero">Valor de a</label>
+            <input id="desafio-numero" type="text" inputmode="decimal" autocomplete="off" size="6">
           </div>
-          <dl id="lab-resultados" class="lab-resultados"></dl>
-          <p id="lab-status" class="lab-status" role="status" aria-live="polite"></p>
-          <button id="lab-recentrar" type="button" class="botao" hidden>Recentrar vista</button>
+          <dl id="desafio-resultados" class="desafio-resultados"></dl>
+          <p id="desafio-status" class="desafio-status" role="status" aria-live="polite"></p>
+          <button id="desafio-recentrar" type="button" class="botao" hidden>Recentrar vista</button>
         </div>
       </div>
     </section>
@@ -178,7 +178,7 @@
     <!-- 6. Tutorial GeoGebra (sempre a última seção) -->
     <section id="geogebra" class="secao">
       <h2>Tutorial GeoGebra <span class="revisar">[REVISAR]</span></h2>
-      <p>Objetivo: reconstruir no GeoGebra a <a href="#laboratorio">cena 2 do laboratório</a> (ângulo de 45°).</p>
+      <p>Objetivo: reconstruir no GeoGebra a <a href="#desafio">cena 2 do desafio</a> (ângulo de 45°).</p>
       <p class="aviso-verificar">Os comandos abaixo são uma proposta e ainda precisam ser testados no GeoGebra
         por alguém do grupo (marcados com <span class="revisar">[VERIFICAR NO GEOGEBRA]</span>).</p>
       <ol class="tutorial">
@@ -225,7 +225,7 @@ v = Vector((2, a))</code></pre>
   <script src="js/mat.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/geradores.js"></script>
-  <script src="js/lab.js"></script>
+  <script src="js/desafio.js"></script>
   <script src="js/quiz.js"></script>
   <script src="js/app.js"></script>
 </body>

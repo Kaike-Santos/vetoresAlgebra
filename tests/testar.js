@@ -28,13 +28,13 @@ checar(perto(V.anguloGraus([1, 3], [2, -4]), 135), 'ângulo entre (1,3) e (2,-4)
 checar(perto(V.anguloGraus([1, 1], [2, 2]), 0, 1e-5),'ângulo de vetores paralelos (clamp do acos)');
 checar(isNaN(V.anguloGraus([0, 0], [1, 2])), 'ângulo com vetor nulo deveria ser NaN');
 checar(String(V.cruz([1, 0, 0], [0, 1, 0])) === '0,0,1', 'cruz(i, j) = k');
-checar(V.ehOrtogonal([3, 2], [4, -6]), 'ehOrtogonal cena 1 do lab');
+checar(V.ehOrtogonal([3, 2], [4, -6]), 'ehOrtogonal cena 1 do desafio');
 checar(!V.ehOrtogonal([3, 2], [4.1, -6]), 'ehOrtogonal falso');
 // Aplicações (seção 4.2)
 checar(V.dot([2, -1, -1], [3, 4, 2]) === 0, 'aplicação 1: F·d = 0 com a = −1');
 checar(V.dot([4, 3, 0], [-3, 4, 5]) === 0, 'aplicação 2: AB·AC = 0 com m = 4');
-// Laboratório
-checar(V.dot([6, 2, -4], [3, 1 - 6, 2]) === 0, 'lab cena 3: a = 6 dá u·v = 0');
+// Desafio
+checar(V.dot([6, 2, -4], [3, 1 - 6, 2]) === 0, 'desafio cena 3: a = 6 dá u·v = 0');
 
 // parseNumero
 var p = V.parseNumero;

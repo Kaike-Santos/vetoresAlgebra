@@ -1,4 +1,4 @@
-/* lab.js — laboratório interativo (canvas 2D e 3D, sem bibliotecas). */
+/* desafio.js — desafio interativo (canvas 2D e 3D, sem bibliotecas). */
 var Vetores = (function (g) { return g.Vetores || (g.Vetores = {}); })(
   typeof globalThis !== 'undefined' ? globalThis : window
 );
@@ -57,16 +57,16 @@ var Vetores = (function (g) { return g.Vetores || (g.Vetores = {}); })(
   /* ---------- Interface ---------- */
 
   function iniciar() {
-    el.canvas = $('lab-canvas');
+    el.canvas = $('desafio-canvas');
     if (!el.canvas) return;
     ctx = el.canvas.getContext('2d');
-    el.slider = $('lab-slider');
-    el.numero = $('lab-numero');
-    el.descricao = $('lab-descricao');
-    el.ajuda = $('lab-ajuda');
-    el.resultados = $('lab-resultados');
-    el.status = $('lab-status');
-    el.recentrar = $('lab-recentrar');
+    el.slider = $('desafio-slider');
+    el.numero = $('desafio-numero');
+    el.descricao = $('desafio-descricao');
+    el.ajuda = $('desafio-ajuda');
+    el.resultados = $('desafio-resultados');
+    el.status = $('desafio-status');
+    el.recentrar = $('desafio-recentrar');
     el.botoes = Array.prototype.slice.call(document.querySelectorAll('[data-cena]'));
 
     el.botoes.forEach(function (b) {
@@ -160,7 +160,7 @@ var Vetores = (function (g) { return g.Vetores || (g.Vetores = {}); })(
     }
     estado.metaOk = ok;
     if (el.status.textContent !== msg) el.status.textContent = msg;
-    el.status.className = 'lab-status' + (ok ? ' ok' : '') + (/suplementar/.test(msg) ? ' alerta' : '');
+    el.status.className = 'desafio-status' + (ok ? ' ok' : '') + (/suplementar/.test(msg) ? ' alerta' : '');
   }
 
   function linha(rotulo, valor) {
@@ -430,5 +430,5 @@ var Vetores = (function (g) { return g.Vetores || (g.Vetores = {}); })(
     }
   }
 
-  V.lab = { iniciar: iniciar, CENAS: CENAS, _estado: estado, _definirA: function (a) { definirA(a); } };
+  V.desafio = { iniciar: iniciar, CENAS: CENAS, _estado: estado, _definirA: function (a) { definirA(a); } };
 })(Vetores);
