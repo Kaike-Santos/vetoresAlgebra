@@ -35,6 +35,12 @@ js/app.js         menu, rolagem e seção ativa
 tests/testar.js   testes (Node)
 ```
 
+## Identidade visual
+
+Cores, raios, sombra, espaçamento e fontes estão como variáveis em `:root` no início de `css/style.css`
+(`--cor-*`, `--raio-*`, `--esp-1` a `--esp-8`, `--vec-*`). Componentes usam só essas variáveis.
+Regras de uso e tabela de contraste: [`docs/identidade-visual.md`](docs/identidade-visual.md).
+
 ## Testes
 
 Precisa do [Node.js](https://nodejs.org) instalado:

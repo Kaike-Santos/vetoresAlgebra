@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <svg class="sprite" aria-hidden="true" focusable="false"><defs><pattern id="ic-grade" width="20" height="20" patternUnits="userSpaceOnUse"><path class="fig-grade-linha" d="M20 0H0V20"></path></pattern><symbol id="ic-livro" viewBox="0 0 24 24"><path d="M4 4.5h5a3 3 0 0 1 3 3V20a2.5 2.5 0 0 0-2.5-2.5H4z"></path><path d="M20 4.5h-5a3 3 0 0 0-3 3V20a2.5 2.5 0 0 1 2.5-2.5H20z"></path></symbol><symbol id="ic-camadas" viewBox="0 0 24 24"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"></path><path d="M3 12.5l9 4.5 9-4.5"></path><path d="M3 16.5l9 4.5 9-4.5"></path></symbol><symbol id="ic-controles" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"></path><circle cx="15" cy="7" r="2"></circle><circle cx="9" cy="17" r="2"></circle></symbol><symbol id="ic-questao" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"></rect><path d="M8 12.5l3 3 5.5-6"></path></symbol><symbol id="ic-terminal" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"></rect><path d="M7 9.5l3 2.5-3 2.5M12.5 15H17"></path></symbol><symbol id="ic-vetor" viewBox="0 0 24 24"><path d="M5 19L18 6"></path><path d="M10 5.5h8.5V14"></path></symbol><symbol id="ic-produto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"></circle></symbol><symbol id="ic-angulo" viewBox="0 0 24 24"><path d="M4 19.5h16M4 19.5L15 5"></path><path d="M10 19.5a6 6 0 0 0-2.3-4.7"></path></symbol><symbol id="ic-ortogonal" viewBox="0 0 24 24"><path d="M4 4v16h16"></path><path d="M4 14h6v6"></path></symbol><symbol id="ic-passos" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10"></path><rect x="3.5" y="4.5" width="3" height="3" rx=".5"></rect><rect x="3.5" y="10.5" width="3" height="3" rx=".5"></rect><rect x="3.5" y="16.5" width="3" height="3" rx=".5"></rect></symbol><symbol id="ic-alerta" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z"></path><path d="M12 10v4.5M12 17.3v.2"></path></symbol><symbol id="ic-carrinho" viewBox="0 0 24 24"><path d="M2.5 4h3l2.4 11h10.6l2-8H7"></path><circle cx="9.5" cy="19.5" r="1.5"></circle><circle cx="17" cy="19.5" r="1.5"></circle></symbol><symbol id="ic-cubo" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M4 7.5l8 4.5 8-4.5M12 12v9"></path></symbol><symbol id="ic-aviao" viewBox="0 0 24 24"><path d="M21 3L3 10.5l7.5 3 3 7.5z"></path><path d="M10.5 13.5L21 3"></path></symbol></defs></svg>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="topo">
@@ -28,20 +29,25 @@
   <main id="conteudo">
 
     <!-- 1. Início -->
+    <div class="faixa-grade">
     <section id="inicio" class="secao inicio">
+      <div class="inicio-texto">
       <p class="sobretitulo">Geometria Analítica · Produto escalar</p>
       <h1>Descobrindo o parâmetro</h1>
       <p class="lead">Aprenda a achar o valor de <i>a</i> que deixa dois vetores ortogonais ou com um ângulo dado.<br>
         Monte a equação com o produto escalar, resolva e confira o resultado.</p>
       <a class="botao primario" href="#desafio">Ir para o desafio</a>
+      </div>
+      <figure class="inicio-figura" aria-hidden="true"><svg viewBox="0 0 300 220" focusable="false"><rect width="300" height="220" fill="url(#ic-grade)"></rect><line class="fig-eixo" x1="0" y1="80" x2="300" y2="80"></line><line class="fig-eixo" x1="100" y1="0" x2="100" y2="220"></line><path class="fig-marca" d="M111.6 72.2L119.4 83.9L107.8 91.6"></path><line class="fig-u" x1="100" y1="80" x2="153.3" y2="44.4"></line><polygon class="fig-u-ponta" points="160,40 153.6,50.3 148.1,41.9"></polygon><line class="fig-v" x1="100" y1="80" x2="175.6" y2="193.3"></line><polygon class="fig-v-ponta" points="180,200 169.7,193.6 178.1,188.1"></polygon><circle class="fig-ponto" cx="100" cy="80" r="3"></circle><text class="fig-rotulo fig-rotulo-u" x="168" y="34">u</text><text class="fig-rotulo fig-rotulo-v" x="190" y="206">v</text><text class="fig-rotulo fig-rotulo-fim" x="286" y="24">u·v = 0</text><text class="fig-rotulo fig-rotulo-eixo" x="290" y="96">x</text><text class="fig-rotulo fig-rotulo-eixo" x="108" y="14">y</text></svg></figure>
     </section>
+    </div>
 
     <!-- 2. Fundamentos -->
     <section id="fundamentos" class="secao">
-      <h2>Fundamentos <span class="revisar">[REVISAR]</span></h2>
+      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-livro"></use></svg>Fundamentos <span class="revisar">[REVISAR]</span></h2>
 
       <article id="f-vetor" class="cartao">
-        <h3>Vetor, componentes e módulo</h3>
+        <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-vetor"></use></svg>Vetor, componentes e módulo</h3>
         <p>No plano, um vetor tem duas componentes: <b>u</b> = (x, y). No espaço, tem três: <b>u</b> = (x, y, z).
           O <strong>módulo</strong> é o comprimento do vetor:</p>
         <p class="formula">|<b>u</b>| = √(x² + y² + z²)</p>
@@ -50,14 +56,14 @@
       </article>
 
       <article id="f-produto" class="cartao">
-        <h3>Produto escalar</h3>
+        <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-produto"></use></svg>Produto escalar</h3>
         <p>Multiplique as componentes de mesma posição e some. O resultado é um <strong>número</strong>, não um vetor.</p>
         <p class="formula"><b>u</b>·<b>v</b> = x₁x₂ + y₁y₂ + z₁z₂</p>
         <p class="exemplo">Exemplo: (2, −1, 3)·(1, 4, 0) = 2·1 + (−1)·4 + 3·0 = 2 − 4 + 0 = −2.</p>
       </article>
 
       <article id="f-angulo" class="cartao">
-        <h3>Ângulo entre vetores</h3>
+        <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-angulo"></use></svg>Ângulo entre vetores</h3>
         <p>Para vetores não nulos, o ângulo θ (entre 0° e 180°) sai de:</p>
         <p class="formula">cos θ = (<b>u</b>·<b>v</b>) / (|<b>u</b>|·|<b>v</b>|)</p>
         <p>O sinal de <b>u</b>·<b>v</b> já diz o tipo de ângulo: positivo ⇒ agudo; zero ⇒ reto; negativo ⇒ obtuso.</p>
@@ -66,14 +72,14 @@
       </article>
 
       <article id="f-ortogonal" class="cartao">
-        <h3>Ortogonalidade</h3>
+        <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-ortogonal"></use></svg>Ortogonalidade</h3>
         <p>Dois vetores não nulos são ortogonais (formam 90°) exatamente quando o produto escalar é zero:</p>
         <p class="formula"><b>u</b> ⊥ <b>v</b> &nbsp;⇔&nbsp; <b>u</b>·<b>v</b> = 0</p>
         <p class="exemplo">Exemplo: (3, 2)·(4, −6) = 12 − 12 = 0 ⇒ ortogonais.</p>
       </article>
 
       <article id="f-metodo" class="cartao destaque">
-        <h3>Método do parâmetro em 4 passos</h3>
+        <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-passos"></use></svg>Método do parâmetro em 4 passos</h3>
         <ol class="passos">
           <li><strong>Escrever a condição</strong> (ortogonal: <b>u</b>·<b>v</b> = 0; ângulo: a fórmula do cosseno).</li>
           <li><strong>Substituir</strong> as componentes, com a letra no lugar, e montar a equação.</li>
@@ -86,7 +92,7 @@
       </article>
 
       <article id="f-raiz-falsa" class="cartao alerta">
-        <h3>Cuidado: a raiz falsa</h3>
+        <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-alerta"></use></svg>Cuidado: a raiz falsa</h3>
         <p>Quando o problema dá um <strong>ângulo</strong>, a equação tem raiz quadrada no módulo. Para resolver, elevamos
           os dois lados ao quadrado, e ela vira uma equação de 2º grau. Só que, ao elevar ao quadrado, o sinal do cosseno
           se perde: uma das raízes pode dar o <strong>ângulo suplementar</strong> (180° − θ), com cosseno de sinal oposto.</p>
@@ -101,10 +107,11 @@
 
     <!-- 3. Aplicações -->
     <section id="aplicacoes" class="secao">
-      <h2>Aplicações</h2>
+      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-camadas"></use></svg>Aplicações</h2>
       <div class="grade-3">
-        <article class="cartao">
-          <h3>1. Empurrando um carrinho</h3>
+        <article class="cartao aplicacao">
+          <figure class="app-figura" aria-hidden="true"><svg viewBox="0 0 240 140" focusable="false"><rect width="240" height="140" fill="url(#ic-grade)"></rect><line class="fig-eixo fig-tracejado" x1="20" y1="100" x2="220" y2="100"></line><path class="fig-marca" d="M72 100L72 88L60 88"></path><line class="fig-u" x1="60" y1="100" x2="192" y2="100"></line><polygon class="fig-u-ponta" points="200,100 189,105 189,95"></polygon><line class="fig-v" x1="60" y1="100" x2="60" y2="32"></line><polygon class="fig-v-ponta" points="60,24 65,35 55,35"></polygon><circle class="fig-ponto" cx="60" cy="100" r="3"></circle><text class="fig-rotulo fig-rotulo-u" x="196" y="90">d</text><text class="fig-rotulo fig-rotulo-v" x="72" y="32">F</text><text class="fig-rotulo fig-rotulo-fim" x="226" y="30">W = 0</text></svg></figure>
+          <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-carrinho"></use></svg>1. Empurrando um carrinho</h3>
           <p><strong>Situação:</strong> ao empurrar um carrinho de compras, só a parte da força que aponta na direção do
             movimento ajuda a andar. Empurrar "para os lados" cansa, mas não move o carrinho.</p>
           <p><strong>Onde está o vetor:</strong> a força das mãos <b>F</b> = (2, a, −1) N e o deslocamento do carrinho
@@ -113,8 +120,9 @@
           <p class="formula">W = 2·3 + a·4 + (−1)·2 = 6 + 4a − 2 = 0 ⇒ <strong>a = −1</strong></p>
           <p class="nota">Com a = −1 a força é perpendicular ao movimento: toda a força vai "para o lado" e o trabalho é zero.</p>
         </article>
-        <article class="cartao">
-          <h3>2. Canto de parede num jogo 3D</h3>
+        <article class="cartao aplicacao">
+          <figure class="app-figura" aria-hidden="true"><svg viewBox="0 0 240 140" focusable="false"><rect width="240" height="140" fill="url(#ic-grade)"></rect><polygon class="fig-plano" points="100,120 200,90 176,10 76,40"></polygon><path class="fig-marca" d="M111.5 116.6L108 105.1L96.6 108.5"></path><line class="fig-u" x1="100" y1="120" x2="192.3" y2="92.3"></line><polygon class="fig-u-ponta" points="200,90 190.9,97.9 188,88.4"></polygon><line class="fig-v" x1="100" y1="120" x2="78.3" y2="47.7"></line><polygon class="fig-v-ponta" points="76,40 83.9,49.1 74.4,52"></polygon><circle class="fig-ponto" cx="100" cy="120" r="3.5"></circle><circle class="fig-ponto" cx="200" cy="90" r="3.5"></circle><circle class="fig-ponto" cx="76" cy="40" r="3.5"></circle><text class="fig-rotulo" x="88" y="134">A</text><text class="fig-rotulo" x="212" y="86">B</text><text class="fig-rotulo" x="64" y="36">C</text></svg></figure>
+          <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-cubo"></use></svg>2. Canto de parede num jogo 3D</h3>
           <p><strong>Situação:</strong> quem monta o cenário de um jogo posiciona os cantos das paredes por coordenadas.
             Se duas paredes não se encontram em ângulo reto, a textura fica torta e o personagem "escorrega" pela quina.</p>
           <p><strong>Onde está o vetor:</strong> o canto fica em A(0, 0, 0) e as paredes seguem até B(4, 3, 0) e C(−3, m, 5).
@@ -123,8 +131,9 @@
           <p class="formula">4·(−3) + 3·m + 0·5 = −12 + 3m = 0 ⇒ <strong>m = 4</strong></p>
           <p class="nota">Os dois vetores partem do mesmo ponto A: é assim que se testa o ângulo em um vértice.</p>
         </article>
-        <article class="cartao">
-          <h3>3. Avião com vento lateral</h3>
+        <article class="cartao aplicacao">
+          <figure class="app-figura" aria-hidden="true"><svg viewBox="0 0 240 140" focusable="false"><rect width="240" height="140" fill="url(#ic-grade)"></rect><line class="fig-eixo" x1="0" y1="80" x2="240" y2="80"></line><line class="fig-eixo" x1="60" y1="0" x2="60" y2="140"></line><path class="fig-arco" d="M83.3 68.4A26 26 0 0 0 68.2 55.3"></path><line class="fig-falso" x1="60" y1="80" x2="79.7" y2="119.4"></line><polygon class="fig-falso-ponta" points="83.3,126.5 73.9,118.9 82.8,114.4"></polygon><line class="fig-u" x1="60" y1="80" x2="79.6" y2="21.2"></line><polygon class="fig-u-ponta" points="82.1,13.6 83.4,25.6 73.9,22.4"></polygon><line class="fig-v" x1="60" y1="80" x2="151.2" y2="34.4"></line><polygon class="fig-v-ponta" points="158.4,30.8 150.8,40.2 146.3,31.3"></polygon><circle class="fig-ponto" cx="60" cy="80" r="3"></circle><text class="fig-rotulo fig-rotulo-u" x="94.1" y="19.6">u</text><text class="fig-rotulo fig-rotulo-v" x="162.4" y="22.8">v</text><text class="fig-rotulo fig-rotulo-ang" x="96.3" y="55.1">45°</text><text class="fig-rotulo fig-rotulo-falso" x="93.3" y="130.5">135°</text></svg></figure>
+          <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-aviao"></use></svg>3. Avião com vento lateral</h3>
           <p><strong>Situação:</strong> com vento forte de lado, o piloto não aponta o nariz do avião direto para o destino:
             ele aponta num ângulo com a rota para compensar o vento. Aqui o ângulo de correção escolhido é 45°.</p>
           <p><strong>Onde está o vetor:</strong> no mapa, a rota até o destino é <b>u</b> = (1, 3) (1 km para leste, 3 km para norte)
@@ -141,7 +150,7 @@
 
     <!-- 4. Desafio -->
     <section id="desafio" class="secao">
-      <h2>Desafio</h2>
+      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-controles"></use></svg>Desafio</h2>
       <p>Escolha uma cena, mude o parâmetro <i>a</i> e veja o produto escalar e o ângulo mudarem ao vivo.</p>
       <div class="cenas" role="group" aria-label="Cenas do desafio">
         <button type="button" class="botao cena" data-cena="0">1 · Ortogonal 2D</button>
@@ -170,7 +179,7 @@
 
     <!-- 5. Questionário -->
     <section id="questionario" class="secao">
-      <h2>Questionário</h2>
+      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-questao"></use></svg>Questionário</h2>
       <p>As questões são geradas na hora, com números novos a cada vez. Primeiro vêm 10 questões base (2 de cada tema);
         depois o questionário insiste nos temas em que você errou mais.</p>
       <div class="quiz cartao">
@@ -189,7 +198,7 @@
 
     <!-- 6. Tutorial GeoGebra (sempre a última seção) -->
     <section id="geogebra" class="secao">
-      <h2>Tutorial GeoGebra <span class="revisar">[REVISAR]</span></h2>
+      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-terminal"></use></svg>Tutorial GeoGebra <span class="revisar">[REVISAR]</span></h2>
       <p>Objetivo: reconstruir no GeoGebra a <a href="#desafio">cena 2 do desafio</a> (ângulo (<b>v</b>, <b>u</b>) de 45°).</p>
       <p class="aviso-verificar">Os comandos abaixo são uma proposta e ainda precisam ser testados no GeoGebra
         por alguém do grupo (marcados com <span class="revisar">[VERIFICAR NO GEOGEBRA]</span>).</p>
