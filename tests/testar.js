@@ -65,6 +65,7 @@ checar(V.exprQuadratica(1, 3, -4) === 'a² + 3a − 4', 'exprQuadratica(1, 3, -4
 
 /* ---------- Geradores ---------- */
 var SEMENTES = 2000;
+var MAIOR_PORQUE = 0; // ≤ 72 caracteres ≈ 2 linhas numa tela de 360 px
 var TEXTO_RUIM = /NaN|undefined|null|Infinity|\[object/;
 
 function dentroDoIntervalo(u) {
@@ -80,6 +81,10 @@ function verificarCampos(q, id) {
     checar(typeof s === 'string' && s.length > 0 && !TEXTO_RUIM.test(s), id + ': passo ' + i + ' inválido: ' + s);
   });
   checar(typeof q.explicacao === 'string' && q.explicacao.length > 0, id + ': explicacao');
+  // feedback de acerto: curto (1 a 2 linhas) e sem lixo
+  var porque = typeof q.porque === 'string' ? q.porque.replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '_') : '';
+  MAIOR_PORQUE = Math.max(MAIOR_PORQUE, porque.length);
+  checar(porque.length > 0 && porque.length <= 72 &&!TEXTO_RUIM.test(porque), id + ': porque inválido (' + porque.length + ' car.): ' + porque);
   checar(typeof q.respostaTexto === 'string' && !TEXTO_RUIM.test(q.respostaTexto), id + ': respostaTexto');
   checar(Array.isArray(q.diagnosticos), id + ': diagnosticos');
   q.diagnosticos.forEach(function (d, i) {

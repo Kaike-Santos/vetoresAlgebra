@@ -218,6 +218,7 @@ var Vetores = (function (g) { return g.Vetores || (g.Vetores = {}); })(
     if (r.correta) {
       el.retorno.className = 'quiz-retorno certo';
       el.retorno.appendChild(criar('p', { 'class': 'quiz-titulo', text: '✔ Correto!' }));
+      el.retorno.appendChild(criar('p', { 'class': 'quiz-porque', html: questao.porque }));
     } else {
       el.retorno.className = 'quiz-retorno errado';
       el.retorno.appendChild(criar('p', { 'class': 'quiz-titulo', html: '✘ Resposta certa: <strong>' + questao.respostaTexto + '</strong>' }));

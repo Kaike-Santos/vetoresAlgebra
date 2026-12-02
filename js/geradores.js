@@ -169,6 +169,7 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
         ],
         explicacao: 'O produto escalar soma os produtos das componentes de mesma posição (x com x, y com y' +
           (dim === 3 ? ', z com z' : '') + ').',
+        porque: 'Produto escalar: ' + contaDot(u, v) + ' = ' + fmt(d) + '.',
         diagnosticos: [
           { teste: function (r) { return perto(r, somaComp, 0.001); },
             dica: 'Você somou as componentes. No produto escalar, primeiro se multiplica x₁·x₂, y₁·y₂' + (dim === 3 ? ', z₁·z₂' : '') + ' e só depois se soma.' },
@@ -192,6 +193,8 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
           raizTexto(n).charAt(0) === '√' ? '≈ ' + fmt(Math.sqrt(n), 2) : 'O módulo é ' + raizTexto(n) + '.'
         ],
         explicacao: 'O módulo é a raiz quadrada da soma dos quadrados das componentes; ele nunca é negativo.',
+        porque: 'Módulo = raiz da soma dos quadrados: √' + fmt(n, 0) +
+          (raizTexto(n).charAt(0) === '√' ? ' ≈ ' + fmt(Math.sqrt(n), 2) : ' = ' + raizTexto(n)) + '.',
         diagnosticos: [
           { teste: function (r) { return n > 1 && perto(r, n); },
             dica: 'Você calculou a soma dos quadrados (' + fmt(n, 0) + '), mas esqueceu de tirar a raiz quadrada.' },
@@ -217,6 +220,8 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
           'Confira: o resultado é igual a |' + U + '|² ' + MENOS + ' |' + W + '|² = ' + fmt(nu2) + ' ' + MENOS + ' ' + termo(nv2) + ' = ' + fmt(val) + '.'
         ],
         explicacao: 'Primeiro calcule os dois vetores (soma e diferença), depois faça o produto escalar entre eles.',
+        porque: 'Soma e diferença, depois o produto escalar: dá |' +
+          U + '|² ' + MENOS + ' |' + W + '|² = ' + fmt(val) + '.',
         diagnosticos: [
           { teste: function (r) { return val !== 0 && perto(r, -val, 0.001); },
             dica: 'Sinal trocado: confira se você fez ' + U + ' ' + MENOS + ' ' + W + ' (e não ' + W + ' ' + MENOS + ' ' + U + ').' },
@@ -268,6 +273,7 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
         'θ = arccos(' + fmt(c, 4) + ') ≈ ' + fmt(theta, 1) + '°'
       ],
       explicacao: 'Use cos θ = (u·v)/(|u|·|v|) e depois aplique o arco-cosseno, com a calculadora em graus.',
+      porque: 'cos θ = (' + U + '·' + W + ')/(|' + U + '|·|' + W + '|) ≈ ' + fmt(c, 4) + ' e arccos dá θ ≈ ' + fmt(theta, 1) + '°.',
       diagnosticos: [
         { teste: function (r) { return !isNaN(acosSemModulo) && perto(r, acosSemModulo, 0.5); },
           dica: 'Você aplicou arccos direto em u·v. Antes é preciso dividir pelo produto dos módulos |u|·|v|.' },
@@ -331,6 +337,8 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
              : 'Como ' + U + '·' + W + ' = ' + fmt(d) + ' ≠ 0, os vetores não são ortogonais.'
       ],
       explicacao: 'Dois vetores não nulos são ortogonais exatamente quando o produto escalar é zero.',
+      porque: orto ? U + '·' + W + ' = 0: produto escalar zero significa vetores ortogonais.'
+                   : U + '·' + W + ' = ' + fmt(d) + ' ≠ 0: os vetores não formam 90°.',
       diagnosticos: [
         { teste: function (r) { return r === 'Sim'; },
           dica: 'Refaça a conta: ' + U + '·' + W + ' = ' + fmt(d) + '. Só é ortogonal se der exatamente zero; "quase zero" não vale.' },
@@ -401,6 +409,9 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
       resposta: resposta,
       passos: passos,
       explicacao: 'Em cada vértice, use os dois vetores que SAEM dele. O ângulo é reto onde o produto escalar desses vetores é zero.',
+      porque: idx === -1
+        ? 'Em nenhum vértice o produto escalar dá zero: não há ângulo reto.'
+        : 'Em ' + resposta + ', os vetores que saem do vértice têm produto escalar zero.',
       diagnosticos: [
         { teste: function (r) { return ROTULOS.indexOf(r) !== -1; },
           dica: 'No vértice escolhido, os vetores que saem dele não têm produto zero. Teste os três vértices, sempre com vetores que partem do mesmo ponto.' },
@@ -454,6 +465,7 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
           ', ' + U + '·' + W + ' = ' + contaDot(u0, v0) + ' = ' + fmt(V.dot(u0, v0)) + ' ✔'
       ],
       explicacao: 'Escreva u·v = 0 com a letra no lugar, junte os termos e isole a. A equação é de 1º grau.',
+      porque: 'Com a = ' + fmt(a0) + ', ' + U + '·' + W + ' = 0: produto escalar zero significa ortogonais.',
       diagnosticos: [
         { teste: function (r) { return perto(r, -a0); },
           dica: 'Erro de sinal ao isolar a: ao passar um termo para o outro lado, o sinal dele troca.' },
@@ -503,6 +515,7 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
           ', ' + U + '·' + W + ' = ' + contaDot(u0, v0) + ' = ' + fmt(V.dot(u0, v0)) + ' ✔'
       ],
       explicacao: 'Quando os dois vetores têm a, aplique a distributiva com cuidado e junte todos os termos com a antes de isolar.',
+      porque: 'Com a = ' + fmt(a0) + ', ' + U + '·' + W + ' = 0: produto escalar zero significa ortogonais.',
       diagnosticos: [
         { teste: function (r) { return perto(r, -a0); },
           dica: 'Erro de sinal ao isolar a: ao passar um termo para o outro lado, o sinal dele troca.' },
@@ -572,6 +585,8 @@ if (typeof module !== 'undefined' && !Vetores.dot) require('./mat.js');
         'Resposta: a = ' + fmt(a2) + '.'
       ],
       explicacao: 'Ao elevar ao quadrado, a equação aceita também o ângulo suplementar. Por isso aparecem duas raízes e só uma tem o sinal certo de u·v.',
+      porque: 'Em a = ' + fmt(a2) + ', ' + U + '·' + W + ' = ' + fmt(dotBoa) + (alvo === 45 ? ' &gt; 0' : ' &lt; 0') + ', como ' + alvo +
+        '° exige; a outra raiz dá ' + outro + '°.',
       diagnosticos: [
         { teste: function (r) { return perto(r, a1); },
           dica: 'Essa raiz dá o ângulo suplementar. Ao elevar ao quadrado você perdeu o sinal do cosseno; substitua e confira.' },
