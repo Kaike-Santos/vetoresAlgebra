@@ -60,7 +60,7 @@ Os nomes usados pelo JavaScript foram mantidos e estilizados como estão. Os nom
 - Cards: `.cartao` = `.card`; `.cartao.destaque` (método); `.cartao.alerta` = `.callout-aviso` (raiz falsa); `.callout` / `.callout-info` (informativo).
 - Laboratório: `.desafio-descricao`, `#desafio-canvas` (só a moldura), `.desafio-painel`, `.desafio-resultados`, `.desafio-status` (`.ok`, `.alerta`), `.badge` / `.badge-meta`.
 - Questionário: `.quiz`, `.quiz-topo`, `.quiz-tag`, `.quiz-enunciado`, `#quiz-resposta`, `.opcao` (`.certa`, `.errada`), `.quiz-aviso`, `.quiz-retorno` (`.certo`, `.errado`), `.quiz-passos`, `.quiz-dica`, `.quiz-tabela`, `.quiz-barra` (pronta; ainda não gerada pelo JS).
-- Tutorial: `.tutorial > li` numerado, `pre`/`code` em fundo claro, `.mostra`, `.aviso-verificar`.
+- Tutorial: `.tutorial > li` numerado, `pre`/`code` em fundo claro, `.mostra`.
 
 Exemplo de barra de progresso, quando o JS passar a gerá-la:
 

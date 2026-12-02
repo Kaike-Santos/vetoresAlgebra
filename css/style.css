@@ -312,13 +312,6 @@ main { padding-top: var(--topo); }
   border: 1px solid var(--cor-primaria); border-radius: var(--raio-sm);
 }
 
-.revisar {
-  display: inline-block; vertical-align: middle;
-  font-family: var(--fonte); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.02em; line-height: 1.5;
-  color: var(--cor-aviso); background: var(--cor-aviso-fundo); border: 1px solid var(--cor-aviso-borda);
-  padding: 1px 6px; border-radius: var(--raio-sm);
-}
-
 .grade-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--esp-4); }
 .grade-3 .cartao { margin-bottom: 0; padding: var(--esp-5); }
 
@@ -531,10 +524,6 @@ input[aria-invalid="true"] { border-color: var(--cor-erro); background: var(--co
 .quiz-hist ul { margin: var(--esp-2) 0 0; padding-left: 1.4em; }
 
 /* ---------- Tutorial GeoGebra ---------- */
-.aviso-verificar {
-  background: var(--cor-aviso-fundo); border: 1px solid var(--cor-aviso-borda); border-radius: var(--raio-lg);
-  padding: var(--esp-3) var(--esp-4);
-}
 .tutorial { list-style: none; counter-reset: tut; padding: 0; margin: var(--esp-5) 0 0; }
 .tutorial > li {
   counter-increment: tut; position: relative;

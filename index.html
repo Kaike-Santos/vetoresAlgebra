@@ -44,7 +44,7 @@
 
     <!-- 2. Fundamentos -->
     <section id="fundamentos" class="secao">
-      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-livro"></use></svg>Fundamentos <span class="revisar">[REVISAR]</span></h2>
+      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-livro"></use></svg>Fundamentos</h2>
 
       <article id="f-vetor" class="cartao">
         <h3><svg class="icone" aria-hidden="true" focusable="false"><use href="#ic-vetor"></use></svg>Vetor, componentes e módulo</h3>
@@ -198,10 +198,8 @@
 
     <!-- 6. Tutorial GeoGebra (sempre a última seção) -->
     <section id="geogebra" class="secao">
-      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-terminal"></use></svg>Tutorial GeoGebra <span class="revisar">[REVISAR]</span></h2>
+      <h2><svg class="icone icone-secao" aria-hidden="true" focusable="false"><use href="#ic-terminal"></use></svg>Tutorial GeoGebra</h2>
       <p>Objetivo: reconstruir no GeoGebra a <a href="#desafio">cena 2 do desafio</a> (ângulo (<b>v</b>, <b>u</b>) de 45°).</p>
-      <p class="aviso-verificar">Os comandos abaixo são uma proposta e ainda precisam ser testados no GeoGebra
-        por alguém do grupo (marcados com <span class="revisar">[VERIFICAR NO GEOGEBRA]</span>).</p>
       <ol class="tutorial">
         <li>
           <h3>Abrir a calculadora</h3>
@@ -212,20 +210,19 @@
         <li>
           <h3>Criar o controle deslizante <i>a</i></h3>
           <pre><code>a = Slider(-10, 10, 0.1)</code></pre>
-          <p class="mostra">Deve aparecer: um controle deslizante <i>a</i> de −10 a 10. <span class="revisar">[VERIFICAR NO GEOGEBRA]</span></p>
+          <p class="mostra">Deve aparecer: um controle deslizante <i>a</i> de −10 a 10.</p>
         </li>
         <li>
           <h3>Criar os vetores <b>u</b> e <b>v</b></h3>
           <pre><code>u = Vector((1, 3))
 v = Vector((2, a))</code></pre>
-          <p class="mostra">Deve aparecer: duas setas saindo da origem; <b>v</b> se move quando você arrasta <i>a</i>. <span class="revisar">[VERIFICAR NO GEOGEBRA]</span></p>
+          <p class="mostra">Deve aparecer: duas setas saindo da origem; <b>v</b> se move quando você arrasta <i>a</i>.</p>
         </li>
         <li>
           <h3>Mostrar o produto escalar e o ângulo (<b>v</b>, <b>u</b>)</h3>
           <pre><code>p = u * v
 θ = Angle(v, u)</code></pre>
-          <p class="mostra">Deve aparecer: o valor de <b>u</b>·<b>v</b> na janela de álgebra e o ângulo (<b>v</b>, <b>u</b>) marcado no desenho.
-            <span class="revisar">[VERIFICAR NO GEOGEBRA]</span></p>
+          <p class="mostra">Deve aparecer: o valor de <b>u</b>·<b>v</b> na janela de álgebra e o ângulo (<b>v</b>, <b>u</b>) marcado no desenho.</p>
           <p class="nota"><strong>Por que (v, u) e não (u, v)?</strong> Na fórmula cos θ = (<b>u</b>·<b>v</b>) / (|<b>u</b>|·|<b>v</b>|)
             a ordem não importa, porque <b>u</b>·<b>v</b> = <b>v</b>·<b>u</b>: o ângulo entre vetores fica sempre entre 0° e 180°.
             Já o GeoGebra mede um ângulo <em>orientado</em>: <code>Angle(v, u)</code> gira de <b>v</b> até <b>u</b> no sentido anti-horário
@@ -239,7 +236,6 @@ v = Vector((2, a))</code></pre>
             Depois coloque a = −4: o ângulo (<b>v</b>, <b>u</b>) vira 135° e <code>p = −10</code>. É a raiz falsa da equação a² + 3a − 4 = 0.</p>
           <p class="nota">Atenção: em a = 6, <b>v</b> = (2, 6) fica paralelo a <b>u</b> (ângulo 0°). Para a &gt; 6, <b>v</b> passa para o
             outro lado de <b>u</b> e o GeoGebra mostra 360° − θ (por exemplo, 352,9° em a = 10, quando o ângulo entre os vetores é 7,1°).</p>
-          <p class="mostra">Prints do grupo: <span class="revisar">[INSERIR PRINTS]</span></p>
         </li>
       </ol>
     </section>
