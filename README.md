@@ -60,5 +60,4 @@ No fim imprime `OK: N casos` ou a lista de falhas.
 - Conferir os textos marcados com **[REVISAR]** (Fundamentos) e remover a marca depois.
 - Executar o Tutorial GeoGebra passo a passo, corrigir a sintaxe dos comandos marcados com
   **[VERIFICAR NO GEOGEBRA]** e inserir os prints.
-- Colocar os nomes do grupo no rodapé.
 - Resolver à mão ao menos 10 questões geradas e comparar com o gabarito (quem confere não pode ser quem escreveu o gerador).
