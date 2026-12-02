@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Descobrindo o parâmetro — vetores e produto escalar</title>
+  <meta name="description" content="Roteiro interativo: como achar o parâmetro que deixa dois vetores ortogonais ou com um ângulo dado, usando o produto escalar.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="marca" href="#inicio">u·v = 0</a>
+      <button id="menu-botao" class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Seções">
+        <a href="#inicio">Início</a>
+        <a href="#fundamentos">Fundamentos</a>
+        <a href="#aplicacoes">Aplicações</a>
+        <a href="#laboratorio">Laboratório</a>
+        <a href="#questionario">Questionário</a>
+        <a href="#geogebra">Tutorial GeoGebra</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 1. Início -->
+    <section id="inicio" class="secao inicio">
+      <p class="sobretitulo">Geometria Analítica · Produto escalar</p>
+      <h1>Descobrindo o parâmetro</h1>
+      <p class="lead">Aprenda a achar o valor de <i>a</i> que deixa dois vetores ortogonais ou com um ângulo dado.<br>
+        Monte a equação com o produto escalar, resolva e confira o resultado.</p>
+      <a class="botao primario" href="#laboratorio">Ir para o laboratório</a>
+    </section>
+
+    <!-- 2. Fundamentos -->
+    <section id="fundamentos" class="secao">
+      <h2>Fundamentos <span class="revisar">[REVISAR]</span></h2>
+
+      <article id="f-vetor" class="cartao">
+        <h3>Vetor, componentes e módulo</h3>
+        <p>No plano, um vetor tem duas componentes: <b>u</b> = (x, y). No espaço, tem três: <b>u</b> = (x, y, z).
+          O <strong>módulo</strong> é o comprimento do vetor:</p>
+        <p class="formula">|<b>u</b>| = √(x² + y² + z²)</p>
+        <p>Em 2D é a mesma conta, sem o z.</p>
+        <p class="exemplo">Exemplos: <b>u</b> = (3, 4) ⇒ |<b>u</b>| = √(9 + 16) = 5. &nbsp; <b>w</b> = (1, 2, 2) ⇒ |<b>w</b>| = √(1 + 4 + 4) = 3.</p>
+      </article>
+
+      <article id="f-produto" class="cartao">
+        <h3>Produto escalar</h3>
+        <p>Multiplique as componentes de mesma posição e some. O resultado é um <strong>número</strong>, não um vetor.</p>
+        <p class="formula"><b>u</b>·<b>v</b> = x₁x₂ + y₁y₂ + z₁z₂</p>
+        <p class="exemplo">Exemplo: (2, −1, 3)·(1, 4, 0) = 2·1 + (−1)·4 + 3·0 = 2 − 4 + 0 = −2.</p>
+      </article>
+
+      <article id="f-angulo" class="cartao">
+        <h3>Ângulo entre vetores</h3>
+        <p>Para vetores não nulos, o ângulo θ (entre 0° e 180°) sai de:</p>
+        <p class="formula">cos θ = (<b>u</b>·<b>v</b>) / (|<b>u</b>|·|<b>v</b>|)</p>
+        <p>O sinal de <b>u</b>·<b>v</b> já diz o tipo de ângulo: positivo ⇒ agudo; zero ⇒ reto; negativo ⇒ obtuso.</p>
+        <p class="exemplo">Exemplo: <b>u</b> = (1, 3) e <b>v</b> = (2, 1). <b>u</b>·<b>v</b> = 2 + 3 = 5, |<b>u</b>| = √10, |<b>v</b>| = √5.
+          cos θ = 5 / √50 = √2/2 ⇒ θ = 45°.</p>
+      </article>
+
+      <article id="f-ortogonal" class="cartao">
+        <h3>Ortogonalidade</h3>
+        <p>Dois vetores não nulos são ortogonais (formam 90°) exatamente quando o produto escalar é zero:</p>
+        <p class="formula"><b>u</b> ⊥ <b>v</b> &nbsp;⇔&nbsp; <b>u</b>·<b>v</b> = 0</p>
+        <p class="exemplo">Exemplo: (3, 2)·(4, −6) = 12 − 12 = 0 ⇒ ortogonais.</p>
+      </article>
+
+      <article id="f-metodo" class="cartao destaque">
+        <h3>Método do parâmetro em 4 passos</h3>
+        <ol class="passos">
+          <li><strong>Escrever a condição</strong> (ortogonal: <b>u</b>·<b>v</b> = 0; ângulo: a fórmula do cosseno).</li>
+          <li><strong>Substituir</strong> as componentes, com a letra no lugar, e montar a equação.</li>
+          <li><strong>Resolver</strong> a equação.</li>
+          <li><strong>Conferir</strong>, substituindo o valor encontrado nos vetores.</li>
+        </ol>
+        <p class="exemplo">Exemplo: <b>u</b> = (3, 2) e <b>v</b> = (a, −6) ortogonais.<br>
+          (1) <b>u</b>·<b>v</b> = 0 &nbsp; (2) 3·a + 2·(−6) = 0 ⇒ 3a − 12 = 0 &nbsp; (3) a = 4 &nbsp;
+          (4) (3, 2)·(4, −6) = 12 − 12 = 0 ✔</p>
+      </article>
+
+      <article id="f-raiz-falsa" class="cartao alerta">
+        <h3>Cuidado: a raiz falsa</h3>
+        <p>Quando o problema dá um <strong>ângulo</strong>, a equação tem raiz quadrada no módulo. Para resolver, elevamos
+          os dois lados ao quadrado, e ela vira uma equação de 2º grau. Só que, ao elevar ao quadrado, o sinal do cosseno
+          se perde: uma das raízes pode dar o <strong>ângulo suplementar</strong> (180° − θ), com cosseno de sinal oposto.</p>
+        <p><strong>Sempre confira o sinal de <b>u</b>·<b>v</b></strong>: para ângulo agudo ele tem que ser positivo; para obtuso, negativo.</p>
+        <p class="exemplo">Exemplo: <b>u</b> = (1, 3), <b>v</b> = (2, a), θ = 45°.<br>
+          <b>u</b>·<b>v</b> = 2 + 3a, |<b>u</b>| = √10, |<b>v</b>| = √(4 + a²).<br>
+          (2 + 3a) / (√10·√(4 + a²)) = √2/2 ⇒ elevando ao quadrado: 2(2 + 3a)² = 10(4 + a²)<br>
+          ⇒ 8a² + 24a − 32 = 0 ⇒ a² + 3a − 4 = 0 ⇒ a = 1 ou a = −4.<br>
+          Conferindo: em a = 1, <b>u</b>·<b>v</b> = 5 &gt; 0 ✔ (45°). Em a = −4, <b>u</b>·<b>v</b> = −10 &lt; 0 ✘ (135°, raiz falsa).</p>
+      </article>
+    </section>
+
+    <!-- 3. Aplicações -->
+    <section id="aplicacoes" class="secao">
+      <h2>Aplicações</h2>
+      <div class="grade-3">
+        <article class="cartao">
+          <h3>1. Trabalho nulo</h3>
+          <p>Uma força <b>F</b> = (2, a, −1) N desloca um objeto por <b>d</b> = (3, 4, 2) m. Para que valor de a o trabalho é nulo?</p>
+          <p>O trabalho é W = <b>F</b>·<b>d</b>. Trabalho nulo ⇒ <b>F</b>·<b>d</b> = 0:</p>
+          <p class="formula">6 + 4a − 2 = 0 ⇒ <strong>a = −1</strong></p>
+          <p class="nota">A força fica perpendicular ao movimento e não realiza trabalho.</p>
+        </article>
+        <article class="cartao">
+          <h3>2. Canto reto de uma estrutura</h3>
+          <p>Os pontos A(0, 0, 0), B(4, 3, 0) e C(−3, m, 5) são cantos de uma peça. Para o ângulo em A ser reto:</p>
+          <p><b>AB</b> = (4, 3, 0), <b>AC</b> = (−3, m, 5) e <b>AB</b>·<b>AC</b> = 0:</p>
+          <p class="formula">−12 + 3m = 0 ⇒ <strong>m = 4</strong></p>
+          <p class="nota">Os dois vetores partem do mesmo ponto A: é assim que se testa o ângulo em um vértice.</p>
+        </article>
+        <article class="cartao">
+          <h3>3. Ângulo desejado</h3>
+          <p>Duas direções <b>u</b> = (1, 3) e <b>v</b> = (2, a) devem formar 45°. A equação fica:</p>
+          <p class="formula">a² + 3a − 4 = 0 ⇒ a = 1 ou a = −4</p>
+          <p>Só <strong>a = 1</strong> dá 45°. Em a = −4 o ângulo é 135°: é a <a href="#f-raiz-falsa">raiz falsa</a>.
+            Veja isso acontecer na <a href="#laboratorio">cena 2 do laboratório</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Laboratório -->
+    <section id="laboratorio" class="secao">
+      <h2>Laboratório</h2>
+      <p>Escolha uma cena, mude o parâmetro <i>a</i> e veja o produto escalar e o ângulo mudarem ao vivo.</p>
+      <div class="cenas" role="group" aria-label="Cenas do laboratório">
+        <button type="button" class="botao cena" data-cena="0">1 · Ortogonal 2D</button>
+        <button type="button" class="botao cena" data-cena="1">2 · Ângulo 45°</button>
+        <button type="button" class="botao cena" data-cena="2">3 · Ortogonal 3D</button>
+      </div>
+      <p id="lab-descricao" class="lab-descricao"></p>
+      <div class="lab-grade">
+        <div class="lab-tela">
+          <canvas id="lab-canvas" tabindex="0" role="img" aria-label="Desenho dos vetores"></canvas>
+          <p id="lab-ajuda" class="lab-ajuda"></p>
+        </div>
+        <div class="lab-painel">
+          <div class="lab-controle">
+            <label for="lab-slider">Parâmetro <i>a</i></label>
+            <input id="lab-slider" type="range" min="-10" max="10" step="0.1" value="0">
+            <label class="visualmente-oculto" for="lab-numero">Valor de a</label>
+            <input id="lab-numero" type="text" inputmode="decimal" autocomplete="off" size="6">
+          </div>
+          <dl id="lab-resultados" class="lab-resultados"></dl>
+          <p id="lab-status" class="lab-status" role="status" aria-live="polite"></p>
+          <button id="lab-recentrar" type="button" class="botao" hidden>Recentrar vista</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Questionário -->
+    <section id="questionario" class="secao">
+      <h2>Questionário</h2>
+      <p>As questões são geradas na hora, com números novos a cada vez. Primeiro vêm 10 questões base (2 de cada tema);
+        depois o questionário insiste nos temas em que você errou mais.</p>
+      <div class="quiz cartao">
+        <div class="quiz-topo">
+          <span id="quiz-progresso" class="quiz-progresso"></span>
+          <span id="quiz-subtema" class="quiz-tag"></span>
+          <button id="quiz-reiniciar" type="button" class="botao pequeno">Reiniciar</button>
+        </div>
+        <div id="quiz-corpo"></div>
+      </div>
+      <details class="quiz-hist">
+        <summary>Seu histórico (todas as tentativas neste navegador)</summary>
+        <div id="quiz-historico"></div>
+      </details>
+    </section>
+
+    <!-- 6. Tutorial GeoGebra (sempre a última seção) -->
+    <section id="geogebra" class="secao">
+      <h2>Tutorial GeoGebra <span class="revisar">[REVISAR]</span></h2>
+      <p>Objetivo: reconstruir no GeoGebra a <a href="#laboratorio">cena 2 do laboratório</a> (ângulo de 45°).</p>
+      <p class="aviso-verificar">Os comandos abaixo são uma proposta e ainda precisam ser testados no GeoGebra
+        por alguém do grupo (marcados com <span class="revisar">[VERIFICAR NO GEOGEBRA]</span>).</p>
+      <ol class="tutorial">
+        <li>
+          <h3>Abrir a calculadora</h3>
+          <p>Acesse <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener">geogebra.org/calculator</a>
+            (calculadora gráfica) ou a <a href="https://www.geogebra.org/3d" target="_blank" rel="noopener">calculadora 3D</a>.</p>
+          <p class="mostra">Deve aparecer: a janela de álgebra à esquerda e o plano cartesiano à direita.</p>
+        </li>
+        <li>
+          <h3>Criar o controle deslizante <i>a</i></h3>
+          <pre><code>a = Slider(-10, 10, 0.1)</code></pre>
+          <p class="mostra">Deve aparecer: um controle deslizante <i>a</i> de −10 a 10. <span class="revisar">[VERIFICAR NO GEOGEBRA]</span></p>
+        </li>
+        <li>
+          <h3>Criar os vetores <b>u</b> e <b>v</b></h3>
+          <pre><code>u = Vector((1, 3))
+v = Vector((2, a))</code></pre>
+          <p class="mostra">Deve aparecer: duas setas saindo da origem; <b>v</b> se move quando você arrasta <i>a</i>. <span class="revisar">[VERIFICAR NO GEOGEBRA]</span></p>
+        </li>
+        <li>
+          <h3>Mostrar o produto escalar e o ângulo</h3>
+          <pre><code>p = u * v
+θ = Angle(u, v)</code></pre>
+          <p class="mostra">Deve aparecer: o valor de <b>u</b>·<b>v</b> na janela de álgebra e o ângulo marcado no desenho.
+            Se o ângulo aparecer como 315° em vez de 45°, o GeoGebra está medindo no outro sentido: troque para <code>Angle(v, u)</code>.
+            <span class="revisar">[VERIFICAR NO GEOGEBRA]</span></p>
+        </li>
+        <li>
+          <h3>Procurar os 45° e a raiz falsa</h3>
+          <p>Arraste <i>a</i> até o ângulo marcar 45°: deve acontecer em a = 1, com <code>p = 5</code>.
+            Depois coloque a = −4: o ângulo vira 135° e <code>p = −10</code>. É a raiz falsa da equação a² + 3a − 4 = 0.</p>
+          <p class="mostra">Prints do grupo: <span class="revisar">[INSERIR PRINTS]</span></p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Trabalho de Geometria Analítica — UNASP, Ciência da Computação, 4º semestre. Tema: descobrir o parâmetro (3ª Lista – Produto Escalar).</p>
+    <p>Grupo: <span class="revisar">[NOMES DO GRUPO]</span> · Código e textos criados com apoio de IA e revisados pelo grupo.</p>
+  </footer>
+
+  <script src="js/mat.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/geradores.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
